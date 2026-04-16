@@ -172,9 +172,6 @@ body{font-family:var(--font);background:var(--warm-white);color:var(--dark-text)
 .dl-icon.email{background:var(--red-light)}
 .dl-item h4{font-size:13px;font-weight:600}
 .dl-item span{font-size:11px;color:var(--muted)}
-.dl-item-wrap{display:flex;flex-direction:column;gap:6px}
-.drive-btn{display:inline-flex;align-items:center;gap:4px;padding:5px 12px;border-radius:6px;border:none;font-size:11px;font-weight:600;color:#fff;background:linear-gradient(135deg,#0F9D58,#4285F4);cursor:pointer;font-family:var(--font);transition:opacity .2s;text-decoration:none;white-space:nowrap}
-.drive-btn:hover{opacity:.85}
 
 /* Toast */
 .toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--deep-navy);color:#fff;padding:12px 28px;border-radius:12px;font-size:14px;font-weight:500;opacity:0;transition:all .35s;pointer-events:none;z-index:999;white-space:nowrap}
@@ -1010,34 +1007,22 @@ body{font-family:var(--font);background:var(--warm-white);color:var(--dark-text)
     <h3>Finance 분석용 더미 데이터</h3>
     <p>시나리오별 실습에 필요한 데이터입니다. Google Sheets에 업로드하여 사용하세요.</p>
     <div class="dl-grid" style="margin-bottom:16px">
-      <div class="dl-item-wrap">
-        <a class="dl-item" href="roche-revenue-data.xlsx" download>
-          <div class="dl-icon data">📊</div>
-          <div><h4>매출데이터.xlsx</h4><span>cobas 6제품군 × 12개월 + 검사량 (2시트)</span></div>
-        </a>
-        <button class="drive-btn" onclick="saveToDrive('roche-revenue-data.xlsx')">📁 Drive에 저장</button>
-      </div>
-      <div class="dl-item-wrap">
-        <a class="dl-item" href="roche-budget-vs-actual.xlsx" download>
-          <div class="dl-icon data">📊</div>
-          <div><h4>BudgetVsActual.xlsx</h4><span>16항목 Budget vs Actual (Q1+Q4)</span></div>
-        </a>
-        <button class="drive-btn" onclick="saveToDrive('roche-budget-vs-actual.xlsx')">📁 Drive에 저장</button>
-      </div>
-      <div class="dl-item-wrap">
-        <a class="dl-item" href="roche-purchase-orders.xlsx" download>
-          <div class="dl-icon data">📊</div>
-          <div><h4>구매발주데이터.xlsx</h4><span>510건 발주 + 공급업체 마스터</span></div>
-        </a>
-        <button class="drive-btn" onclick="saveToDrive('roche-purchase-orders.xlsx')">📁 Drive에 저장</button>
-      </div>
-      <div class="dl-item-wrap">
-        <a class="dl-item" href="roche-workspace-data.xlsx" download>
-          <div class="dl-icon email">📧</div>
-          <div><h4>Workspace실습데이터.xlsx</h4><span>이메일·회의록·계약서·설문 (4시트)</span></div>
-        </a>
-        <button class="drive-btn" onclick="saveToDrive('roche-workspace-data.xlsx')">📁 Drive에 저장</button>
-      </div>
+      <a class="dl-item" href="roche-revenue-data.xlsx" download>
+        <div class="dl-icon data">📊</div>
+        <div><h4>매출데이터.xlsx</h4><span>cobas 6제품군 × 12개월 + 검사량 (2시트)</span></div>
+      </a>
+      <a class="dl-item" href="roche-budget-vs-actual.xlsx" download>
+        <div class="dl-icon data">📊</div>
+        <div><h4>BudgetVsActual.xlsx</h4><span>16항목 Budget vs Actual (Q1+Q4)</span></div>
+      </a>
+      <a class="dl-item" href="roche-purchase-orders.xlsx" download>
+        <div class="dl-icon data">📊</div>
+        <div><h4>구매발주데이터.xlsx</h4><span>510건 발주 + 공급업체 마스터</span></div>
+      </a>
+      <a class="dl-item" href="roche-workspace-data.xlsx" download>
+        <div class="dl-icon email">📧</div>
+        <div><h4>Workspace실습데이터.xlsx</h4><span>이메일·회의록·계약서·설문 (4시트)</span></div>
+      </a>
     </div>
   </div>
 
@@ -1651,38 +1636,26 @@ A4 2페이지 이내, 표 중심으로 간결하게</div>
   
   <div class="section-label">Finance 분석용 (Sheets + Forecast + SCM)</div>
   <div class="dl-grid" style="margin-bottom:20px">
-    <div class="dl-item-wrap">
-      <a class="dl-item" href="roche-revenue-data.xlsx" download>
-        <div class="dl-icon data">📊</div>
-        <div><h4>매출데이터.xlsx</h4><span>cobas 6제품군 × 12개월 매출 + 검사량 (2시트)</span></div>
-      </a>
-      <button class="drive-btn" onclick="saveToDrive('roche-revenue-data.xlsx')">📁 Drive에 저장</button>
-    </div>
-    <div class="dl-item-wrap">
-      <a class="dl-item" href="roche-budget-vs-actual.xlsx" download>
-        <div class="dl-icon data">📊</div>
-        <div><h4>BudgetVsActual.xlsx</h4><span>16항목 Budget vs Actual (Q1 2026 + Q4 2025)</span></div>
-      </a>
-      <button class="drive-btn" onclick="saveToDrive('roche-budget-vs-actual.xlsx')">📁 Drive에 저장</button>
-    </div>
-    <div class="dl-item-wrap">
-      <a class="dl-item" href="roche-purchase-orders.xlsx" download>
-        <div class="dl-icon data">📊</div>
-        <div><h4>구매발주데이터.xlsx</h4><span>510건 발주 + 공급업체 마스터 (이상패턴 포함)</span></div>
-      </a>
-      <button class="drive-btn" onclick="saveToDrive('roche-purchase-orders.xlsx')">📁 Drive에 저장</button>
-    </div>
+    <a class="dl-item" href="roche-revenue-data.xlsx" download>
+      <div class="dl-icon data">📊</div>
+      <div><h4>매출데이터.xlsx</h4><span>cobas 6제품군 × 12개월 매출 + 검사량 (2시트)</span></div>
+    </a>
+    <a class="dl-item" href="roche-budget-vs-actual.xlsx" download>
+      <div class="dl-icon data">📊</div>
+      <div><h4>BudgetVsActual.xlsx</h4><span>16항목 Budget vs Actual (Q1 2026 + Q4 2025)</span></div>
+    </a>
+    <a class="dl-item" href="roche-purchase-orders.xlsx" download>
+      <div class="dl-icon data">📊</div>
+      <div><h4>구매발주데이터.xlsx</h4><span>510건 발주 + 공급업체 마스터 (이상패턴 포함)</span></div>
+    </a>
   </div>
 
   <div class="section-label">Workspace 도구 실습용 (Docs + Gmail + Meet + NotebookLM)</div>
   <div class="dl-grid">
-    <div class="dl-item-wrap">
-      <a class="dl-item" href="roche-workspace-data.xlsx" download>
-        <div class="dl-icon email">📧</div>
-        <div><h4>Workspace실습데이터.xlsx</h4><span>이메일 8건 + 회의록 + 계약서 8건 + 설문 20건 (4시트)</span></div>
-      </a>
-      <button class="drive-btn" onclick="saveToDrive('roche-workspace-data.xlsx')">📁 Drive에 저장</button>
-    </div>
+    <a class="dl-item" href="roche-workspace-data.xlsx" download>
+      <div class="dl-icon email">📧</div>
+      <div><h4>Workspace실습데이터.xlsx</h4><span>이메일 8건 + 회의록 + 계약서 8건 + 설문 20건 (4시트)</span></div>
+    </a>
   </div>
 </div>
 
@@ -1708,16 +1681,6 @@ A4 2페이지 이내, 표 중심으로 간결하게</div>
 </div>
 
 <script>
-// ═══ BASE URL (GitHub Pages) ═══
-const BASE_URL = "https://socialkim.github.io/roche-finance-ai";
-
-// ═══ GOOGLE DRIVE SAVE ═══
-function saveToDrive(filename) {
-  const fileUrl = BASE_URL ? BASE_URL + '/' + filename : filename;
-  const driveUrl = 'https://drive.google.com/uc?export=open&url=' + encodeURIComponent(fileUrl);
-  window.open(driveUrl, '_blank');
-}
-
 // ═══ MODE SWITCHING ═══
 function switchMode(mode) {
   // Toggle mode buttons
